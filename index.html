@@ -299,6 +299,13 @@ header{top:max(15px,env(safe-area-inset-top))}
 <style>
 #schedule #meet-custom{width:100%;height:auto;min-height:48px;font:inherit;font-size:17px;color:inherit;padding:10px 12px;border:1px solid #28496f;border-radius:10px;background:#fff}
 </style>
+<style>
+/* iOS Safari sizes date fields by their own content unless the native look is off */
+#schedule fieldset{min-width:0;grid-template-columns:minmax(0,1fr)}
+#schedule #meet-custom{-webkit-appearance:none;appearance:none;display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin:0;text-align:left;line-height:26px}
+#schedule #meet-custom[hidden]{display:none}
+#schedule #meet-custom::-webkit-date-and-time-value{text-align:left;margin:0;min-height:26px}
+</style>
 </head>
 <body data-phase="flight">
 <div class="land" aria-hidden="true"></div>
